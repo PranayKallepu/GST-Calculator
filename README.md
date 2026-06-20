@@ -2,7 +2,7 @@
 
 A fast, responsive, and modern GST Calculator web application built with **Next.js 15 (App Router)**, **TypeScript**, and **Tailwind CSS**. Designed as a premium SaaS landing page, it features both standard and reverse GST calculators, validation, copy-to-clipboard functionality, and SEO integration.
 
-Live URL: <https://gst-calculator.vercel.app/>
+Live URL: <https://gst-calculator-rho-nine.vercel.app/>
 
 ![alt text](image.png)
 
