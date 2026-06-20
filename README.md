@@ -2,6 +2,10 @@
 
 A fast, responsive, and modern GST Calculator web application built with **Next.js 15 (App Router)**, **TypeScript**, and **Tailwind CSS**. Designed as a premium SaaS landing page, it features both standard and reverse GST calculators, validation, copy-to-clipboard functionality, and SEO integration.
 
+Live URL: <https://gst-calculator.vercel.app/>
+
+![alt text](image.png)
+
 ## Folder Structure
 
 ```
@@ -28,17 +32,20 @@ GST-Calculator/
 Follow these steps to run the project locally on your machine:
 
 1. **Clone the repository:**
+
    ```bash
    git clone <your-repository-url>
    cd GST-Calculator
    ```
 
 2. **Install all dependencies:**
+
    ```bash
    npm install
    ```
 
 3. **Start the local development server:**
+
    ```bash
    npm run dev
    ```
@@ -79,6 +86,7 @@ git push -u origin main
 Deploying your Next.js application to Vercel is simple and free:
 
 ### Option 1: Via Vercel Git Integration (Recommended)
+
 1. Go to [Vercel](https://vercel.com) and log in.
 2. Click **Add New** > **Project**.
 3. Import your GitHub repository (`GST-Calculator`).
@@ -86,15 +94,21 @@ Deploying your Next.js application to Vercel is simple and free:
 5. Click **Deploy**. Vercel will automatically build and deploy the app. Every push to `main` will trigger a new deployment.
 
 ### Option 2: Via Vercel CLI
+
 1. Install the Vercel CLI globally:
+
    ```bash
    npm install -g vercel
    ```
+
 2. Authenticate and deploy by running:
+
    ```bash
    vercel
    ```
+
 3. Follow the on-screen prompts. Once configured, run the following to deploy to production:
+
    ```bash
    vercel --prod
    ```
@@ -102,6 +116,7 @@ Deploying your Next.js application to Vercel is simple and free:
 ---
 
 ## Technical Specifications
+
 * **Framework:** Next.js 15 (App Router)
 * **Language:** TypeScript
 * **Styling:** Tailwind CSS (Custom HSL scheme)
